@@ -55,8 +55,11 @@ String variables have a special `$` postfix in the name to identify them as such
 
 The following examples clarify:
 * `a=1`  creates a new variable called a (if doesn't exist already) and assigns it to the expression
-* 'dim b[10]`   declares an array called b with 10 elements. NOTE: Array indices start at 1 not 0
+* `dim b[10]`   declares an array called b with 10 elements. NOTE: Array indices start at 1 not 0
 * `b[1]=1`   stores a value in to the first element of array b
 * `dim c$[10]`   declares a string called c with 10 characters.  NOTE: this needs to include the zero terminator
-* `c$="Hello"  copies in to c$ the string expression (in the example, just a literal)
+* `c$="Hello"`  copies in to c$ the string expression (in the example, just a literal)
+* `dim d[5,7]`   declares an integer array called d with 5 rows and 7 columns
+* `dim e$[10,30]`   declares a string array called e$ containing 10 strings of 30 characters
+
 
