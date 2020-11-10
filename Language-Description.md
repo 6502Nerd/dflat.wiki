@@ -8,7 +8,7 @@ Best to show the dflat approach with a simple and time honoured example of Hello
 
 `100 def_hello()`
 
-`110  println "Hello, world"`
+`110     println "Hello, world"`
 
 `120 enddef`
 
@@ -35,14 +35,28 @@ dflat uses 2 byte signed integers as its core number format, which means numbers
 
 The following expression operators are available on integers in order of precedence (where equal, always evaluated left->right);
 * `()` : brackets
-* `*  / \` : multiply, divide, modulus
-* `+  -` : addition, subtraction
-* `and  or` : boolean AND, OR
+* `*  / \` : integer multiply, divide, modulus
+* `<< >>` : bit shift left, shift right
+* `+  -` : integer addition, subtraction
+* `& | ^` : logical (bitwise) AND, OR, EOR
+* `<= >= < > <>` : boolean less than or equal, greater than or equal, less than, greater than, not equal
+* `==` : equal
+
 
 ## Variables
 dflat has two types of variable; integers and strings, with arrays of either type being allowed.
 
 Variables names are case sensitive and start with a letter then any number of letters and numbers.  Variables don't have to declared before first use.
 
-### Integer variables
-The default type of a variable is integer
+The default type of a variable stores a 2 byte signed integer and simple variables can be used when needed.
+Arrays of integers up to two dimensions can be used, but must be declared in advance.
+
+String variables have a special `$` postfix in the name to identify them as such.  Also, they must be declared in advance with a maximum size like an array.  Arrays of strings are allowed by declaring two dimensions.
+
+The following examples clarify:
+* `a=1`  creates a new variable called a (if doesn't exist already) and assigns it to the expression
+* 'dim b[10]`   declares an array called b with 10 elements. NOTE: Array indices start at 1 not 0
+* `b[1]=1`   stores a value in to the first element of array b
+* `dim c$[10]`   declares a string called c with 10 characters.  NOTE: this needs to include the zero terminator
+* `c$="Hello"  copies in to c$ the string expression (in the example, just a literal)
+
