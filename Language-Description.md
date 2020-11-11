@@ -6,11 +6,9 @@ But you will still see line numbers - why? Line numbers in dflat are used to ord
 # Example
 Best to show the dflat approach with a simple and time honoured example of Hello World..
 
-`100 def_hello()`
-
-`110     println "Hello, world"`
-
-`120 enddef`
+* `100 def_hello()`
+* `110     println "Hello, world"`
+* `120 enddef`
 
 So what's going on here is;
 * Line 100 defines a procedure called _hello which takes no parameters (parameters and variables we'll cover later)
