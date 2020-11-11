@@ -42,6 +42,7 @@ The following expression operators are available on integers in order of precede
 * `<= >= < > <>` : boolean less than or equal, greater than or equal, less than, greater than, not equal
 * `==` : equal
 
+It is important to note that the boolean operators evaluate to -1 (0xffff) for true conditions and 0 (0x0000) for false.
 
 ## Variables
 dflat has two types of variable; integers and strings, with arrays of either type being allowed.
